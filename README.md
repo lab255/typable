@@ -1,4 +1,4 @@
-# Typable
+# Typable · type.able.online
 
 An open type family for interfaces and publishing, made for
 [Design.able.online](https://github.com/lab255/designable),
@@ -20,6 +20,19 @@ rendering), so nothing reflows.
 **In development, nothing released yet.** Fonts appear here at each release.
 The first release will be Latin (with Vietnamese); Greek, Cyrillic, Arabic,
 Devanagari and a CJK companion follow.
+
+## Install (from the first release)
+
+```sh
+npm install @able.online/type
+```
+
+```css
+@import "@able.online/type/typable.css";
+```
+
+Or download the fonts from [type.able.online](https://type.able.online) or
+this repo's releases.
 
 ## Files (from the first release)
 
